@@ -134,7 +134,7 @@ WorkWise_PH/
 
 See `knowledge/` and Section 11 of `docs/WorkWise_PH_Documentation_Report.docx`. Official information is summarized from the United Nations, DOLE, the Bureau of Local Employment, TESDA, and the International Labour Organization.
 
-## Group members
+## Buddy System Duo
 
 - Jose Gabriel P. Yana
 - Renell Josh I. Cerquis
