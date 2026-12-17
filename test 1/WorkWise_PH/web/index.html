@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WorkWise PH - an SDG 8 career and decent-work guide for Filipino jobseekers.">
+  <title>WorkWise PH | Career & Decent Work Guide</title>
+  <link rel="stylesheet" href="/web/style.css">
+  <script src="/web/chat.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <p class="eyebrow">SDG 8 · DECENT WORK AND ECONOMIC GROWTH</p>
+        <h1>WorkWise <span>PH</span></h1>
+        <p class="subtitle">A simple guide for job preparation, workplace basics, and skills resources.</p>
+      </div>
+      <button type="button" id="reset" class="secondary" disabled>New conversation</button>
+    </header>
+    <section class="welcome" aria-label="About WorkWise PH">
+      <strong>Welcome!</strong>
+      <p>Ask about preparing for a job, interview checklists, estimated gross pay, or official employment and training resources in the Philippines.</p>
+      <p class="small">WorkWise PH provides general educational guidance. It does not guarantee employment or replace official advice.</p>
+    </section>
+    <p id="status" role="status">Connecting…</p>
+    <section id="messages" aria-label="Conversation" aria-live="polite"></section>
+    <form id="chat">
+      <label for="message">Your message</label>
+      <textarea id="message" rows="3" maxlength="1500" placeholder="Example: Make an interview checklist for an entry-level applicant." required></textarea>
+      <div class="form-footer">
+        <span class="small">Please do not share passwords, bank details, or government ID numbers.</span>
+        <button id="send" disabled>Send</button>
+      </div>
+    </form>
+    <footer>WorkWise PH · DS314 Final Project · Jose Gabriel P. Yana &amp; Renell Josh I. Cerquis</footer>
+  </main>
+</body>
+</html>
